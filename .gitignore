@@ -1,0 +1,13 @@
+# Node
+node_modules/
+package-lock.json
+dist
+release
+
+# IDEs
+.idea
+.vs
+.vscode
+
+# Platform
+.DS_Store
