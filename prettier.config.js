@@ -1,10 +1,7 @@
-﻿/** @type {import("prettier").Config} */
-const config = {
-  semi: false,
-  singleQuote: true,
-  trailingComma: 'all',
-  printWidth: 100,
-  tabWidth: 2,
-}
-
-export default config
+﻿export default {
+    trailingComma: 'es5',
+    tabWidth: 4,
+    semi: true,
+    singleQuote: true,
+    plugins: ['prettier-plugin-tailwindcss'],
+};
