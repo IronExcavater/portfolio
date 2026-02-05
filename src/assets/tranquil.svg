@@ -1,0 +1,31 @@
+<svg width="1600" height="700" viewBox="0 0 1600 700" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="mountain-1" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#e0e9f3" stop-opacity="0.95" />
+      <stop offset="70%" stop-color="#e0e9f3" stop-opacity="0.7" />
+      <stop offset="100%" stop-color="#e0e9f3" stop-opacity="0" />
+    </linearGradient>
+    <linearGradient id="mountain-2" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#ccd9e8" stop-opacity="0.9" />
+      <stop offset="70%" stop-color="#ccd9e8" stop-opacity="0.6" />
+      <stop offset="100%" stop-color="#ccd9e8" stop-opacity="0" />
+    </linearGradient>
+    <linearGradient id="mountain-3" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#b9cbe0" stop-opacity="0.85" />
+      <stop offset="70%" stop-color="#b9cbe0" stop-opacity="0.55" />
+      <stop offset="100%" stop-color="#b9cbe0" stop-opacity="0" />
+    </linearGradient>
+  </defs>
+  <path
+    d="M0 420L200 300L400 420L600 300L800 420L1000 300L1200 420L1400 300L1600 420V700H0V420Z"
+    fill="url(#mountain-1)"
+  />
+  <path
+    d="M0 500L200 360L400 500L600 360L800 500L1000 360L1200 500L1400 360L1600 500V700H0V500Z"
+    fill="url(#mountain-2)"
+  />
+  <path
+    d="M0 570L200 430L400 570L600 430L800 570L1000 430L1200 570L1400 430L1600 570V700H0V570Z"
+    fill="url(#mountain-3)"
+  />
+</svg>
