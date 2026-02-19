@@ -42,7 +42,7 @@ export const Experience = () => {
     <div className="page">
       <section className="section">
         <div className="section-heading">
-          <h2 className="text-3xl font-semibold">Work experience</h2>
+          <h2 className="section-title">Work experience</h2>
           <p className="section-subtitle">Hands-on roles that shaped how I build.</p>
         </div>
         <div className="experience-stack">
@@ -146,7 +146,7 @@ export const Experience = () => {
 
       <section className="section">
         <div className="section-heading">
-          <h2 className="text-3xl font-semibold">Education</h2>
+          <h2 className="section-title">Education</h2>
           <p className="section-subtitle">Academic foundation in games development.</p>
         </div>
         <div className="education-stack">
@@ -157,25 +157,27 @@ export const Experience = () => {
               hasRecord ? '' : ' education-card--no-secondary'
             }`
 
-            const skillsPrimary = item.skills && item.skills.length > 0 ? (
-              <div className="card-skills card-skills-primary">
-                {item.skills.map((skill) => (
-                  <span key={skill} className="chip">
-                    {skill}
-                  </span>
-                ))}
-              </div>
-            ) : null
+            const skillsPrimary =
+              item.skills && item.skills.length > 0 ? (
+                <div className="card-skills card-skills-primary">
+                  {item.skills.map((skill) => (
+                    <span key={skill} className="chip">
+                      {skill}
+                    </span>
+                  ))}
+                </div>
+              ) : null
 
-            const skillsMedia = item.skills && item.skills.length > 0 ? (
-              <div className="card-skills card-skills-media">
-                {item.skills.map((skill) => (
-                  <span key={skill} className="chip">
-                    {skill}
-                  </span>
-                ))}
-              </div>
-            ) : null
+            const skillsMedia =
+              item.skills && item.skills.length > 0 ? (
+                <div className="card-skills card-skills-media">
+                  {item.skills.map((skill) => (
+                    <span key={skill} className="chip">
+                      {skill}
+                    </span>
+                  ))}
+                </div>
+              ) : null
 
             return (
               <div key={item.school} className="education-row">
@@ -193,9 +195,7 @@ export const Experience = () => {
                             <p className="text-sm text-(--color-muted)">{item.program}</p>
                           </div>
                         </div>
-                        <p className="text-sm font-semibold text-(--color-accent)">
-                          {item.detail}
-                        </p>
+                        <p className="text-sm font-semibold text-(--color-accent)">{item.detail}</p>
                         {description ? <p className="card-paragraph">{description}</p> : null}
                       </div>
                       {skillsPrimary}

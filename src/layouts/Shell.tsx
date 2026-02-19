@@ -126,7 +126,7 @@ export const Shell = ({ children }: PropsWithChildren) => {
   useEffect(() => {
     const handlePointerDown = (event: MouseEvent) => {
       const dropdown = dropdownRef.current
-      if (!dropdown || !dropdown.open) return
+      if (!dropdown?.open) return
       if (!dropdown.contains(event.target as Node)) {
         dropdown.open = false
       }
@@ -305,7 +305,7 @@ export const Shell = ({ children }: PropsWithChildren) => {
   }, [])
 
   return (
-    <TooltipProvider delayDuration={200}>
+    <TooltipProvider delayDuration={120} skipDelayDuration={900}>
       <div className="shell">
         <div className="animated-bg" aria-hidden="true" />
         <header className="topbar">

@@ -56,7 +56,7 @@ export const Home = () => {
   const handleScrollHint = () => {
     const target = document.getElementById('projects')
     if (!target) return
-    const topbar = document.querySelector('.topbar') as HTMLElement | null
+    const topbar = document.querySelector<HTMLElement>('.topbar')
     const offset = (topbar?.offsetHeight ?? 0) + 24
     const targetTop = target.getBoundingClientRect().top + window.scrollY - offset
     window.scrollTo({ top: targetTop, behavior: 'smooth' })
@@ -72,7 +72,7 @@ export const Home = () => {
         setShowScrollHint(false)
         return
       }
-      const topbar = document.querySelector('.topbar') as HTMLElement | null
+      const topbar = document.querySelector<HTMLElement>('.topbar')
       const offset = (topbar?.offsetHeight ?? 0) + 32
       const availableHeight = Math.max(viewportHeight - offset, 0)
       const threshold = Math.max(40, availableHeight * 0.08)
@@ -100,8 +100,8 @@ export const Home = () => {
               </p>
               <h1 className="hero-title">{profile.name}</h1>
               <p className="lead">
-                I build digital spaces that feel calm, tactile, and alive — from movement-heavy games
-                to tools that invite people to stay a while.
+                I build digital spaces that feel calm, tactile, and alive — from movement-heavy
+                games to tools that invite people to stay a while.
               </p>
               <p className="max-w-[58ch] text-(--color-muted)">
                 I care about detail, rhythm, and the way systems soften the longer you interact with
@@ -126,7 +126,6 @@ export const Home = () => {
                 </span>
               </div>
             </div>
-
           </div>
           <div className="hero-right">
             <div className="hero-portrait" />
@@ -149,14 +148,9 @@ export const Home = () => {
         </div>
         <div className="project-grid">
           {featured.map((project) => {
-            const link = project.repo ? `https://github.com/${project.repo}` : undefined
+            const link = project.repo ? `https://github.com/${project.repo}` : project.url
             return (
-              <ProjectCard
-                key={project.slug}
-                project={project}
-                linkTo={link}
-                linkScope="text"
-              />
+              <ProjectCard key={project.slug} project={project} linkTo={link} linkScope="text" />
             )
           })}
         </div>
@@ -170,9 +164,7 @@ export const Home = () => {
       <section className="section">
         <div className="section-heading">
           <h2 className="section-title">Experience highlights</h2>
-          <p className="section-subtitle">
-            Roles that shaped how I work with people and systems.
-          </p>
+          <p className="section-subtitle">Roles that shaped how I work with people and systems.</p>
         </div>
         <div className="list-grid">
           {experiences.slice(0, 2).map((item) => {
@@ -223,4 +215,3 @@ export const Home = () => {
     </div>
   )
 }
-

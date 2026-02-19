@@ -1,6 +1,6 @@
 ﻿@import 'https://fonts.googleapis.com/css2?family=Geist:wght@300;400;500;600;700&family=Geist+Mono:wght@400;600&display=swap';
 
-@import "tailwindcss";
+@import 'tailwindcss';
 @config "../../tailwind.config.js";
 @source "../../index.html";
 @source "../**/*.ts";
@@ -150,7 +150,10 @@ body {
   font-size: 0.85rem;
   font-weight: 600;
   box-shadow: 0 6px 16px rgb(17 27 39 / 8%);
-  transition: transform 240ms ease, box-shadow 240ms ease, border-color 240ms ease,
+  transition:
+    transform 240ms ease,
+    box-shadow 240ms ease,
+    border-color 240ms ease,
     background 240ms ease;
 }
 
@@ -192,7 +195,10 @@ body {
   gap: 8px;
   font-weight: 600;
   box-shadow: 0 6px 16px rgb(17 27 39 / 8%);
-  transition: transform 240ms ease, box-shadow 240ms ease, border-color 240ms ease,
+  transition:
+    transform 240ms ease,
+    box-shadow 240ms ease,
+    border-color 240ms ease,
     background 240ms ease;
 }
 
@@ -303,7 +309,10 @@ body {
   background: rgb(255 255 255 / 35%);
   color: var(--color-text);
   box-shadow: 0 6px 16px rgb(17 27 39 / 8%);
-  transition: transform 240ms ease, box-shadow 240ms ease, border-color 240ms ease;
+  transition:
+    transform 240ms ease,
+    box-shadow 240ms ease,
+    border-color 240ms ease;
 }
 
 .icon-button:hover {
@@ -360,7 +369,9 @@ body {
   bottom: 16px;
   left: 50%;
   transform: translateX(-50%);
-  transition: transform 200ms ease, color 200ms ease;
+  transition:
+    transform 200ms ease,
+    color 200ms ease;
 }
 
 .scroll-hint:hover {
@@ -398,7 +409,7 @@ body {
 }
 
 .section-title {
-  font-size: 1.5rem;
+  font-size: clamp(1.9rem, 2.8vw, 2.35rem);
   font-weight: 600;
 }
 
@@ -510,7 +521,10 @@ body {
   gap: 10px;
   padding: clamp(18px, 2.2vw, 26px);
   min-height: 320px;
-  transition: transform 240ms ease, box-shadow 240ms ease, border-color 240ms ease;
+  transition:
+    transform 240ms ease,
+    box-shadow 240ms ease,
+    border-color 240ms ease;
   overflow: visible;
 }
 
@@ -529,7 +543,10 @@ body {
   flex-direction: column;
   gap: 18px;
   padding: clamp(18px, 2.2vw, 26px);
-  transition: transform 240ms ease, box-shadow 240ms ease, border-color 240ms ease;
+  transition:
+    transform 240ms ease,
+    box-shadow 240ms ease,
+    border-color 240ms ease;
   overflow: visible;
 }
 
@@ -547,9 +564,7 @@ body {
   --carousel-fade-size-y: 12px;
   --carousel-peek: 56px;
   --carousel-edge: 22px;
-  --carousel-slide-width: calc(
-    100% - (var(--carousel-peek) * 2) - (var(--carousel-edge) * 2)
-  );
+  --carousel-slide-width: calc(100% - (var(--carousel-peek) * 2) - (var(--carousel-edge) * 2));
 }
 
 .carousel-inset {
@@ -895,7 +910,11 @@ html::-webkit-scrollbar {
   border-radius: 999px;
   background: rgb(23 33 43 / 55%);
   box-shadow: 0 0 12px rgb(17 27 39 / 20%);
-  transition: width 150ms ease, right 150ms ease, background 150ms ease, box-shadow 150ms ease;
+  transition:
+    width 150ms ease,
+    right 150ms ease,
+    background 150ms ease,
+    box-shadow 150ms ease;
 }
 
 .custom-scrollbar:hover .custom-scrollbar__thumb,
@@ -905,7 +924,6 @@ body.is-dragging .custom-scrollbar__thumb {
   background: rgb(23 33 43 / 75%);
   box-shadow: 0 0 16px rgb(17 27 39 / 26%);
 }
-
 
 .card-lift:hover {
   transform: translateY(-4px);
@@ -920,7 +938,9 @@ body.is-dragging .custom-scrollbar__thumb {
   display: inline-flex;
   align-items: center;
   gap: 8px;
-  transition: transform 200ms ease, color 200ms ease;
+  transition:
+    transform 200ms ease,
+    color 200ms ease;
 }
 
 .view-all-link:hover {
@@ -1012,7 +1032,7 @@ body.is-dragging .custom-scrollbar__thumb {
 .scroll-top {
   position: fixed;
   right: clamp(16px, 3vw, 32px);
-  bottom: clamp(24px, 5vw, 30px);;
+  bottom: clamp(24px, 5vw, 30px);
   width: 44px;
   height: 44px;
   border-radius: 999px;
@@ -1025,7 +1045,9 @@ body.is-dragging .custom-scrollbar__thumb {
   opacity: 0;
   pointer-events: none;
   transform: translateY(6px);
-  transition: opacity 200ms ease, transform 200ms ease;
+  transition:
+    opacity 200ms ease,
+    transform 200ms ease;
   z-index: 40;
 }
 
@@ -1089,8 +1111,12 @@ body.is-dragging .custom-scrollbar__thumb {
   top: clamp(24px, 6vh, 90px);
   left: clamp(20px, 8vw, 160px);
   border-radius: 999px;
-  background:
-    radial-gradient(circle at 50% 50%, rgb(255 248 240 / 92%) 0%, rgb(255 236 214 / 80%) 58%, transparent 62%);
+  background: radial-gradient(
+    circle at 50% 50%,
+    rgb(255 248 240 / 92%) 0%,
+    rgb(255 236 214 / 80%) 58%,
+    transparent 62%
+  );
   box-shadow: 0 0 28px rgb(255 240 220 / 35%);
   opacity: 0.85;
   animation: sun-drift 26s ease-in-out infinite;
@@ -1167,9 +1193,11 @@ body.is-dragging .custom-scrollbar__thumb {
   animation-timing-function: cubic-bezier(0.2, 0.8, 0.2, 1);
   will-change: opacity, transform;
   z-index: 1000;
+  pointer-events: none;
 }
 
 .tooltip-content[data-state='delayed-open'],
+.tooltip-content[data-state='instant-open'],
 .tooltip-content[data-state='open'] {
   animation-name: tooltip-in;
   opacity: 1;
@@ -1312,9 +1340,7 @@ body.is-dragging .custom-scrollbar__thumb {
   --rail-dot-size: 10px;
   --rail-line-width: 2px;
   --rail-line-x: calc(var(--rail-dot-size) / 2);
-  --rail-line-right: calc(
-    var(--rail-width) - var(--rail-line-x) - (var(--rail-line-width) / 2)
-  );
+  --rail-line-right: calc(var(--rail-width) - var(--rail-line-x) - (var(--rail-line-width) / 2));
   --rail-text-gap: 18px;
   --rail-line-left: auto;
 }
@@ -1703,7 +1729,6 @@ body.is-dragging .custom-scrollbar__thumb {
   }
 }
 
-
 @media (max-width: 738px) {
   .experience-card,
   .education-card {
@@ -1871,7 +1896,7 @@ body.is-dragging .custom-scrollbar__thumb {
   }
 
   .section-title {
-    font-size: 1.3rem;
+    font-size: clamp(1.6rem, 7.2vw, 1.95rem);
   }
 
   .section-subtitle {
@@ -2153,22 +2178,38 @@ body.is-dragging .custom-scrollbar__thumb {
 @keyframes orb-drift {
   0%,
   100% {
-    background-position: 10% 20%, 90% 30%, 30% 80%, 75% 75%;
+    background-position:
+      10% 20%,
+      90% 30%,
+      30% 80%,
+      75% 75%;
   }
 
   50% {
-    background-position: 14% 26%, 86% 22%, 36% 74%, 70% 70%;
+    background-position:
+      14% 26%,
+      86% 22%,
+      36% 74%,
+      70% 70%;
   }
 }
 
 @keyframes orb-drift-alt {
   0%,
   100% {
-    background-position: 15% 40%, 85% 60%, 60% 15%, 30% 70%;
+    background-position:
+      15% 40%,
+      85% 60%,
+      60% 15%,
+      30% 70%;
   }
 
   50% {
-    background-position: 20% 34%, 80% 66%, 55% 22%, 36% 62%;
+    background-position:
+      20% 34%,
+      80% 66%,
+      55% 22%,
+      36% 62%;
   }
 }
 
@@ -2192,8 +2233,6 @@ body.is-dragging .custom-scrollbar__thumb {
     background-position-x: calc(-1 * var(--bg-tile));
   }
 }
-
-
 
 @media (prefers-reduced-motion: reduce) {
   * {

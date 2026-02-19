@@ -19,26 +19,28 @@ export const Projects = () => {
 
   return (
     <div className="page">
-      <header className="section-heading">
-        <h1 className="text-2xl font-semibold sm:text-3xl">Projects</h1>
-        <p className="section-subtitle">Games, tools, and experiments I’ve built end to end.</p>
-      </header>
+      <section className="section">
+        <header className="section-heading">
+          <h1 className="section-title">Projects</h1>
+          <p className="section-subtitle">Games, tools, and experiments I’ve built end to end.</p>
+        </header>
 
-      <div className="project-grid">
-        {projects.map((project) => {
-          const link = project.repo ? `https://github.com/${project.repo}` : undefined
+        <div className="project-grid">
+          {projects.map((project) => {
+            const link = project.repo ? `https://github.com/${project.repo}` : project.url
 
-          return (
-            <ProjectCard
-              key={project.slug}
-              id={`proj-${project.slug}`}
-              project={project}
-              linkTo={link}
-              linkScope="text"
-            />
-          )
-        })}
-      </div>
+            return (
+              <ProjectCard
+                key={project.slug}
+                id={`proj-${project.slug}`}
+                project={project}
+                linkTo={link}
+                linkScope="text"
+              />
+            )
+          })}
+        </div>
+      </section>
     </div>
   )
 }
